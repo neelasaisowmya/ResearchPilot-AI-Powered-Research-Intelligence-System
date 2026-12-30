@@ -1,0 +1,19 @@
+# Core
+streamlit>=1.46
+groq>=0.30
+langgraph>=0.4
+httpx>=0.27
+pypdf>=4.0
+python-dotenv>=1.0
+pandas>=2.0
+numpy>=1.26
+
+# Machine learning + deep learning
+scikit-learn>=1.3
+faiss-cpu>=1.8
+sentence-transformers>=3.0   # installs PyTorch; loads the SciBERT-based SPECTER model
+
+# Optional REST API (python run_api.py)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
